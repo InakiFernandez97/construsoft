@@ -1,0 +1,212 @@
+[25-Mar-2026 16:52:14 America/Santiago] PHP Fatal error:  Uncaught DivisionByZeroError: Division by zero in /home/nplanet/public_html/construsoft.nplanet.cl/app/models/Proyectos.php:547
+Stack trace:
+#0 /home/nplanet/public_html/construsoft.nplanet.cl/app/controllers/Proyectos.php(95): ProyectosModel->progProy('6')
+#1 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/route.php(60): Proyectos->proyectosVIEW('6')
+#2 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/route.php(211): LazyControllerProxy->__call('proyectosVIEW', Array)
+#3 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/loader.php(65): require('/home/nplanet/p...')
+#4 /home/nplanet/public_html/construsoft.nplanet.cl/public/index.php(69): include('/home/nplanet/p...')
+#5 {main}
+  thrown in /home/nplanet/public_html/construsoft.nplanet.cl/app/models/Proyectos.php on line 547
+[25-Mar-2026 16:59:16 America/Santiago] PHP Fatal error:  Uncaught DivisionByZeroError: Division by zero in /home/nplanet/public_html/construsoft.nplanet.cl/app/models/Proyectos.php:547
+Stack trace:
+#0 /home/nplanet/public_html/construsoft.nplanet.cl/app/controllers/Proyectos.php(95): ProyectosModel->progProy('6')
+#1 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/route.php(60): Proyectos->proyectosVIEW('6')
+#2 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/route.php(211): LazyControllerProxy->__call('proyectosVIEW', Array)
+#3 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/loader.php(65): require('/home/nplanet/p...')
+#4 /home/nplanet/public_html/construsoft.nplanet.cl/public/index.php(69): include('/home/nplanet/p...')
+#5 {main}
+  thrown in /home/nplanet/public_html/construsoft.nplanet.cl/app/models/Proyectos.php on line 547
+[25-Mar-2026 16:59:20 America/Santiago] PHP Fatal error:  Uncaught DivisionByZeroError: Division by zero in /home/nplanet/public_html/construsoft.nplanet.cl/app/models/Proyectos.php:547
+Stack trace:
+#0 /home/nplanet/public_html/construsoft.nplanet.cl/app/controllers/Proyectos.php(95): ProyectosModel->progProy('6')
+#1 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/route.php(60): Proyectos->proyectosVIEW('6')
+#2 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/route.php(211): LazyControllerProxy->__call('proyectosVIEW', Array)
+#3 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/loader.php(65): require('/home/nplanet/p...')
+#4 /home/nplanet/public_html/construsoft.nplanet.cl/public/index.php(69): include('/home/nplanet/p...')
+#5 {main}
+  thrown in /home/nplanet/public_html/construsoft.nplanet.cl/app/models/Proyectos.php on line 547
+[25-Mar-2026 16:59:57 America/Santiago] PHP Fatal error:  Uncaught DivisionByZeroError: Division by zero in /home/nplanet/public_html/construsoft.nplanet.cl/app/models/Proyectos.php:547
+Stack trace:
+#0 /home/nplanet/public_html/construsoft.nplanet.cl/app/controllers/Proyectos.php(95): ProyectosModel->progProy('6')
+#1 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/route.php(60): Proyectos->proyectosVIEW('6')
+#2 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/route.php(211): LazyControllerProxy->__call('proyectosVIEW', Array)
+#3 /home/nplanet/public_html/construsoft.nplanet.cl/app/config/loader.php(65): require('/home/nplanet/p...')
+#4 /home/nplanet/public_html/construsoft.nplanet.cl/public/index.php(69): include('/home/nplanet/p...')
+#5 {main}
+  thrown in /home/nplanet/public_html/construsoft.nplanet.cl/app/models/Proyectos.php on line 547
+[25-Mar-2026 21:43:20 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[26-Mar-2026 15:43:54 America/Santiago] PHP Warning:  Undefined array key "user" in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/modulos/footer.php on line 3
+[26-Mar-2026 15:43:54 America/Santiago] PHP Warning:  Undefined array key "privilegio" in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/modulos/footer.php on line 3
+[26-Mar-2026 15:43:54 America/Santiago] PHP Warning:  Undefined array key "privilegio" in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/modulos/footer.php on line 3
+[26-Mar-2026 15:43:54 America/Santiago] PHP Warning:  Undefined array key "privilegio" in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/modulos/footer.php on line 3
+[26-Mar-2026 15:43:54 America/Santiago] PHP Warning:  Undefined array key "privilegio" in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/modulos/footer.php on line 3
+[26-Mar-2026 15:44:18 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 11:58:33 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 13:11:25 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 13:14:44 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 13:15:24 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 13:24:15 America/Santiago] PHP Warning:  Undefined array key "grupo" in /home/nplanet/public_html/construsoft.nplanet.cl/app/models/Proyectos.php on line 185
+[27-Mar-2026 13:25:17 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 13:27:33 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 13:28:48 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:49 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:49 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:49 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:50 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:50 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:50 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:50 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:51 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:51 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:51 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:51 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:51 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:51 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:52 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:28:52 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:14 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:17 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:29 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:29 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:30 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:30 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:30 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:30 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:31 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:31 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:35 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:36 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:36 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:36 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:36 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:36 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:36 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:37 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:37 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:37 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:37 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:37 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:55 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:55 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:55 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:55 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:58 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:58 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:58 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:58 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:58 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:59 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:59 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:29:59 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:30:08 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:33:11 America/Santiago] Error en index.php: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') 
+                AND m.id_material = bd.id_item 
+                AND bd.i...' at line 6
+[27-Mar-2026 13:33:39 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 13:34:18 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 13:34:44 America/Santiago] Error en index.php: SQLSTATE[22007]: Invalid datetime format: 1366 Incorrect integer value: '' for column `nplanet_construccion`.`ped_mat_log`.`id_item` at row 1
+[27-Mar-2026 13:35:15 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 13:35:17 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
+[27-Mar-2026 13:35:26 America/Santiago] PHP Warning:  Trying to access array offset on value of type bool in /home/nplanet/public_html/construsoft.nplanet.cl/app/views/proyectos/verproyecto.php on line 110
