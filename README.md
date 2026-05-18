@@ -15,17 +15,3 @@ El archivo incluye una sección para "CONFIGURACIÓN PARA DESARROLLO LOCAL" (com
 
 El proyecto está listo para que puedas modificar unos cuadros de texto en la interfaz (inputs/editables) según tus necesidades.
 
-## Subir a GitHub
-
-Pasos rápidos para publicar en GitHub:
-
-1. Crea un repositorio nuevo en GitHub (sin README ni .gitignore).
-2. En tu máquina, añade el remoto y sube la rama principal:
-
-```bash
-git remote add origin https://github.com/USUARIO/NOMBRE_REPO.git
-git branch -M main
-git push -u origin main
-```
-
-Sustituye `USUARIO` y `NOMBRE_REPO` por los valores de tu cuenta.
